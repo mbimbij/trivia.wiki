@@ -1,5 +1,6 @@
 * Stakeholders & leurs besoins sont identifiés
   * Run, SRE et besoins d'observabilité
+  * Métriques métiers
   * Testeurs (pour maintenir des tests e2e par exemple)
   * Equipe de support (des nouveaux process à mettre en place, un système de backend à modifier)
   * Communication, Community Management, Annonce
