@@ -5,6 +5,7 @@
   * éxécutés sur les envs
 * déploiements et tests ok sur env
 * déploiements et tests ok en prod
+  * stable en prod
 * tests / validation des besoins des autres parties prenantes (stakeholders)
 * hand-over au run / SRE
 
