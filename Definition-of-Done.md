@@ -1,4 +1,5 @@
-* Tests fonctionnels écrits et validés
+* Tests (et autres critères) d'acceptance validés
+* Autres tests fonctionnels écrits et validés
 * Pas de régression sur les tests - fonctionnels et non-fonctionnels
   * en local
   * éxécutés par la pipeline
