@@ -3,3 +3,4 @@
   * [Team Manifesto](https://github.com/mbimbij/trivia/wiki/Team-Manifesto)
   * [Working Agreements](https://github.com/mbimbij/trivia/wiki/Working-Agreements)
   * [Definition of Ready](https://github.com/mbimbij/trivia/wiki/Definition-of-Ready)
+  * [Definition of Done](https://github.com/mbimbij/trivia/wiki/Definition-of-Done)
