@@ -1,9 +1,8 @@
 Pourquoi ce projet :
-1. Showcase mes compétences, à autrui et à moi même
-2. Être un "exemplar" de la manière dont je veux travailler concrètement
-3. Bac à sable pour tester des (bonnes) pratiques de "Software Engineering", typiquement le ISE playbook de Microsoft en tant que point de départ
-4. Gagner confiance et développer ma capacité à faire
-5. "Keep me honest" à propos de ce que je sais faire
+1. Montrer mes compétences, à autrui et à moi-même
+2. Montrer la manière dont je veux travailler concrètement, à autrui et à moi-même
+3. Bac à sable d'implémentation de (bonnes) pratiques de "Software Engineering", typiquement le ISE playbook de Microsoft en tant que point de départ
+4. Confiance : Gagner confiance & "Keep me honest" dans ma capacité à faire
 
 Les principes et valeurs : 
 * **Collective Ownership**
