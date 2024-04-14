@@ -7,7 +7,7 @@
 # Attitude générale attendue 
 
 * **Collective Ownership**
-  * Tout appartient à tous : Il est encouragé que tout le monde soit curieux, s'approprie et cherche à contribuer à absolument TOUS les aspects du projet: fonctionnel, technique, gestion.
+  * Tout appartient à tous : Anti-Silos. Il est encouragé que tout le monde soit curieux, s'approprie et cherche à contribuer à absolument TOUS les aspects du projet: fonctionnel, technique, gestion.
   * Monomaniaques : Celleux qui cherchent à rester sur un seul domaine d'expertise sont aussi bienvenu-e-s.
   * Responsables : Cependant, chaque aspect a un-e ou plusieurs responsables à un moment donné. Ils sont au moins RA en termes de RACI. Ils sont aussi chargés de diffuser la connaissance. Il est encouragé à ce que ces responsables tournent parmi les membres de l'équipe, les plus compétents aidant les moins compétents à devenir responsables.
 * **Respect** :
@@ -24,9 +24,21 @@
   * Désaccord : Ne pas cacher un désaccord, technique, fonctionnel, organisationnel ou humain. Les recevoir, ne pas les esquiver 
   * Critiques : Savoir les exprimer et les recevoir, dans le respect.
   * Démocratie : Toute décision doit être prise publiquement et tous les membres peuvent participer au-x débats et décisions : session ad-hoc, groupe de travail, retrospectives, etc.
+  * "Make the Implicit Explicit" : 
 * **Trust but Verify**
 
-# Agilité & Devops
+# Agilité
+* **Manifeste Agile**: On essaie de suivre les principes du manifeste agile
+  * indidivus et interactions > processus et outils
+  * logiciels opérationnels > documentation exhaustive
+  * collaboration avec les clients > négociation contractuelle
+  * adaptation au changement > suivi d'un plan
+* **Action Readiness**
+  * cf Definition of Ready pour rentrer un ticket dans le backlog
+  * cf page dédiée pour "Definition of Done"
+  * Acceptance Criteria <u>à revisiter</u>
+
+# Devops
 * **Release Process**
   * code review sauf si "expedite"
   * tests de composant lors du build
@@ -35,10 +47,9 @@
   * blue-green / canary et contrôle de bascule du traffic à prévoir <u>à revisiter</u> (patterns de déploiement sûrs)
   * single-click rollback
   * roll back automatiques <u>à revisiter</u> (sous quelles conditions on rollback, notifications on fait quoi du code ?)
-* **Action Readiness**
-  * cf Definition of Ready pour rentrer un ticket dans le backlog
-  * cf page dédiée pour "Definition of Done"
-  * Acceptance Criteria <u>à revisiter</u>
+  * full automatique, aucune action manuelle pour les actions
+* **You Build it, You Run It** 
+  * Pas de séparation dev / ops. Les devs s'occupent de la prod, du run et de répondre aux incidents. On peut mettre en
 
 # Craftspersonship
 
@@ -49,6 +60,7 @@
   * fonctionnels : unit, "integration", composant, système / e2e, acceptance (à quel-s niveau)
   * cross-fonctionnels : perf (à détailler),
   * coverage: discussion & spike à prévoir sur un pourcentage minimum et une inclusion ou non à une quality gate.
+  * You build it, you test it: l'écriture des tests est une responsabilité conjointe (3 amigos), mais l'écriture du code de test, sa bonne éxécution, sa fiabilité et son maintien est la responsabilité du dev.
 * **Dette Technique**
   * On évite d'en créer autant que possible
   * On se permet de le faire : création d'un ticket de remboursement de dette technique. Peut nécessiter un spike technique. Gouvernance à prévoir
