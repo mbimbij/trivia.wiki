@@ -8,8 +8,9 @@
 
 * **Collective Ownership**
   * Tout appartient à tous : Anti-Silos. Il est encouragé que tout le monde soit curieux, s'approprie et cherche à contribuer à absolument TOUS les aspects du projet: fonctionnel, technique, gestion.
-  * Monomaniaques : Celleux qui cherchent à rester sur un seul domaine d'expertise sont aussi bienvenu-e-s.
+  * Exceptions : Celleux qui cherchent à rester sur un seul domaine d'expertise sont aussi bienvenu-e-s.
   * Responsables : Cependant, chaque aspect a un-e ou plusieurs responsables à un moment donné. Ils sont au moins RA en termes de RACI. Ils sont aussi chargés de diffuser la connaissance. Il est encouragé à ce que ces responsables tournent parmi les membres de l'équipe, les plus compétents aidant les moins compétents à devenir responsables.
+  * SPOF humain : on fait tout pour éviter que la connaissance ou l'expertise sur un domaine donné soient détenues par une seule personne. cf responsabilité des responsables -> diffuser la connaissance.
 * **Respect** :
   * Humilité : respecter les écarts d'expertise et d'expérience, dans les 2 sens. Nous sommes fondamentalement égaux, personne n'est plus ou moins important.
   * Ecoute : tout le monde est entendu, aussi bien en termes d'idée, propositions, plan, qu'en termes de feedback : positif ou négatif, sur les aspects technique, fonctionnel, organisationnels, humain.
@@ -18,7 +19,7 @@
   * Les 4 accords : parole impeccable, ne pas prendre les choses personnellement, ne pas faire d'hypothèse, faire de son mieux
 * **Collaboration**
   * cf agile manifesto: Face to Face Communication is the best way to share information.
-  * Pair & Mob Programming sont les bienvenus
+  * Pair & Mob Programming sont les bienvenus. Une demande de pairing ne doit JAMAIS être refusée, sinon il y a un problème humain plus grave qu'il faut résoudre de toute urgence.
   * Réserver des créneaux dans la semaine pour des échanges dans l'équipe : tech, fonctionnel, orga
 * **Transparence**
   * Désaccord : Ne pas cacher un désaccord, technique, fonctionnel, organisationnel ou humain. Les recevoir, ne pas les esquiver 
