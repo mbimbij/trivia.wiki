@@ -1,4 +1,5 @@
 * [Home](https://github.com/mbimbij/trivia/wiki)
+* [Mission and Vision](https://github.com/mbimbij/trivia/wiki/Mission-and-Vision)
 * [Team Agreements](https://github.com/mbimbij/trivia/wiki/Team-Agreements)
   * [Team Manifesto](https://github.com/mbimbij/trivia/wiki/Team-Manifesto)
   * [Working Agreements](https://github.com/mbimbij/trivia/wiki/Working-Agreements)
