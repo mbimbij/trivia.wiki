@@ -1,6 +1,7 @@
 - Infra
 - CI/CD
 - Fonctionnel
+- Organisationnel
 - Dev
   - Design
   - Refacto
