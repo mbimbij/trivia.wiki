@@ -19,8 +19,11 @@
   * Les 4 accords : parole impeccable, ne pas prendre les choses personnellement, ne pas faire d'hypothèse, faire de son mieux
 * **Collaboration**
   * cf agile manifesto: Face to Face Communication is the best way to share information.
-  * Pair & Mob Programming sont les bienvenus. Une demande de pairing ne doit JAMAIS être refusée, sinon il y a un problème humain plus grave qu'il faut résoudre de toute urgence.
+  * Pair & Mob Programming sont plus que bienvenus, ces pratiques encouragés. Une demande de pairing ne doit JAMAIS être refusée, sinon il y a un problème humain plus grave qu'il faut résoudre de toute urgence. Il est bon de travailler seul par moments, mais on évite de faire des choses dans son coin, SURTOUT si ça a un impact sur le design, l'archi, la manière de travailler ou un quelconque processus: soit nouveau, soit en place.
   * Réserver des créneaux dans la semaine pour des échanges dans l'équipe : tech, fonctionnel, orga
+  * Pas d'obstructionnisme: On s'assure de comprendre autrui avant de refuser. Refus => responsabilité de proposer une alternative
+  * Pas de "yakafocon": On n'émet pas de proposition "en l'air". Celui qui propose fait.
+  * Nurture: les idées nouvelles sont fragiles, on laisse le temps et l'espace de les murir en bienveillance, sauf troll ou exception, on évite de les démonter immédiatement.
 * **Transparence**
   * Désaccord : Ne pas cacher un désaccord, technique, fonctionnel, organisationnel ou humain. Les recevoir, ne pas les esquiver 
   * Critiques : Savoir les exprimer et les recevoir, dans le respect.
