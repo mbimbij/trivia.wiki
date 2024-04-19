@@ -8,7 +8,7 @@
 
 * **Collective Ownership**
   * Tout appartient à tous : Anti-Silos. Il est encouragé que tout le monde soit curieux, s'approprie et cherche à contribuer à absolument TOUS les aspects du projet: fonctionnel, technique, gestion.
-  * Exceptions : Celleux qui cherchent à rester sur un seul domaine d'expertise sont aussi bienvenu-e-s.
+  * Exceptions : Celleux qui cherchent à rester sur un seul domaine d'expertise sont aussi bienvenu-e-s, mais iels représentent l'exception plus que la norme.
   * Responsables : Cependant, chaque aspect a un-e ou plusieurs responsables à un moment donné. Ils sont au moins RA en termes de RACI. Ils sont aussi chargés de diffuser la connaissance. Il est encouragé à ce que ces responsables tournent parmi les membres de l'équipe, les plus compétents aidant les moins compétents à devenir responsables.
   * SPOF humain : on fait tout pour éviter que la connaissance ou l'expertise sur un domaine donné soient détenues par une seule personne. cf responsabilité des responsables -> diffuser la connaissance.
 * **Respect** :
