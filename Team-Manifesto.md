@@ -20,7 +20,7 @@
 * **Collaboration**
   * cf agile manifesto: Face to Face Communication is the best way to share information.
   * Pair & Mob Programming sont plus que bienvenus, ces pratiques encouragés. Une demande de pairing ne doit JAMAIS être refusée, sinon il y a un problème humain plus grave qu'il faut résoudre de toute urgence. Il est bon de travailler seul par moments, mais on évite de faire des choses dans son coin, SURTOUT si ça a un impact sur le design, l'archi, la manière de travailler ou un quelconque processus: soit nouveau, soit en place.
-  * Réserver des créneaux dans la semaine pour des échanges dans l'équipe : tech, fonctionnel, orga
+  * Réserver des créneaux dans la semaine pour des échanges dans l'équipe : tech, fonctionnel, orga. Typiquement après le daily
   * Pas d'obstructionnisme: On s'assure de comprendre autrui avant de refuser. Refus => responsabilité de proposer une alternative
   * Pas de "yakafocon": On n'émet pas de proposition "en l'air". Celui qui propose fait.
   * Nurture: les idées nouvelles sont fragiles, on laisse le temps et l'espace de les murir en bienveillance, sauf troll ou exception, on évite de les démonter immédiatement.
