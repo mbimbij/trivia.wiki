@@ -1,4 +1,4 @@
-![image](https://github.com/mbimbij/trivia/assets/1097193/ff657435-e520-4e37-86a5-97d7b6ccfad7)
+![image](https://github.com/mbimbij/trivia/assets/1097193/6ba9c047-52c7-407e-8a25-7b8019aa9be3)
 
 # Staging
 1. (optional) approve
