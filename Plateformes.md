@@ -1,5 +1,5 @@
 | plateforme | websockets                         | prix | "facile" |
 |------------|------------------------------------|------|----------|
-| AppRunner  | <span style="color:red">non</span> | ds   | ds       |
+| AppRunner  | <code style="color : red"non</code> | ds   | ds       |
 |            |                                    |      |          |
 |            |                                    |      |          |
