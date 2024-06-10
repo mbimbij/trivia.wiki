@@ -1,3 +1,5 @@
 |plateforme | websockets | prix | "facile"|
----
-|a|a|a|a|
+|------|----|---|---|
+| ds     | ds   | ds  | ds  |
+|      |    |   |   |
+|      |    |   |   |
