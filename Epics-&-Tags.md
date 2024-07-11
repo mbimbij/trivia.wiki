@@ -1,16 +1,16 @@
-- Infra
-- CI/CD
-- Features
-- Spikes
-- Visuel
-- Observabilité
-- Data
-- Bugs
-- Design
-- Refacto
-- Tests
-- Perfs
-- Archi
+- [Infra]
+- [CI/CD]
+- [Features]
+- [Spikes]
+- [Visuel]
+- [Observabilité]
+- [Data]
+- [Bugs]
+- [Design]
+- [Refacto]
+- [Tests]
+- [Perfs]
+- [Archi]
 
 ---
 
