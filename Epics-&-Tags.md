@@ -1,12 +1,16 @@
 - Infra
 - CI/CD
-- Fonctionnel
-- Organisationnel
-- Dev
-  - Design
-  - Refacto
-  - Tests
-- Archi - TBD (Perfs, Sécu, Résilience, SLO & QoS, Scalabilité, etc.)
+- Features
+- Spikes
+- Visuel
+- Observabilité
+- Data
+- Bugs
+- Design
+- Refacto
+- Tests
+- Perfs
+- Archi
 
 ---
 
