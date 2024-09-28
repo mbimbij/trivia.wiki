@@ -6,3 +6,5 @@
   * [Definition of Ready](https://github.com/mbimbij/trivia/wiki/Definition-of-Ready)
   * [Definition of Done](https://github.com/mbimbij/trivia/wiki/Definition-of-Done)
 * [Epics & Tags](https://github.com/mbimbij/trivia/wiki/Epics-&-Tags)
+* Features
+  * [Create a Game](https://github.com/mbimbij/trivia/wiki/Epics-&-Tags)
