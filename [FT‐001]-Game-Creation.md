@@ -19,6 +19,9 @@ Refactor the creation of a new game, using a visually appealing form. The user c
 
 # Code Design
 
+[high-level](https://miro.com/app/board/uXjVMplWo4k=/)
+
+
 # Tests
 * Happy case 1
 * Happy case 2
