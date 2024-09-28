@@ -7,4 +7,4 @@
   * [Definition of Done](https://github.com/mbimbij/trivia/wiki/Definition-of-Done)
 * [Epics & Tags](https://github.com/mbimbij/trivia/wiki/Epics-&-Tags)
 * Features
-  * [Create a Game](https://github.com/mbimbij/trivia/wiki/Epics-&-Tags)
+  * [Create a Game](https://github.com/mbimbij/trivia/wiki/%5BFT%E2%80%90001%5D-Game-Creation)
