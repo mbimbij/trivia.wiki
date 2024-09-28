@@ -31,4 +31,5 @@ Refactor how a user joins a game, using a visually appealing form. The user can 
 
 # Questions
 * In what cases exactly do we want to save or reset the input value, if at all ? 
-* do we save the name entered for a given game, or for all games ?
+* Do we save the name entered for a given game, or for all games ?
+* Verify a same player cannot join a same game with 2 different names on the backend
