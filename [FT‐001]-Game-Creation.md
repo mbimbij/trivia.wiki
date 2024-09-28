@@ -20,4 +20,12 @@ Refactor the creation of a new game, using a visually appealing form. The user c
 # Code Design
 
 # Tests
-* ertytr
+* Happy case 1
+* Happy case 2
+* Alt Flow 1
+* Happy case 1 - postcondition 1 - successful game creation resets the form inputs
+* Alt Flow 2 - case 1 - click on cancel save the inputs
+* Alt Flow 2 - case 2 - click outside save the inputs
+* Error Case 1
+* Error Case 2
+* Error Case 3
