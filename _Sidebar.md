@@ -8,3 +8,4 @@
 * [Epics & Tags](https://github.com/mbimbij/trivia/wiki/Epics-&-Tags)
 * Features
   * [[FT‐001] Game Creation](https://github.com/mbimbij/trivia/wiki/%5BFT%E2%80%90001%5D-Game-Creation)
+  * [[FT‐002] Join Game refactor](https://github.com/mbimbij/trivia/wiki/%5BFT%E2%80%90002%5D-Join-Game-refactor)
