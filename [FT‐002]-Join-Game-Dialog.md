@@ -8,14 +8,16 @@ Refactor how a user joins a game, using a visually appealing form. The user can 
 
 # Rules
 1. R1 - the player name cannot be blank
+2. R2 - the player name cannot be a duplicate of an existing player name
 
 # Scenarios & Examples
 1. Happy case 1: The user joins a game successfully without changing its name
 2. Happy case 2: The user joins a game successfully with a different name
 3. Alt Flow 1: Clicking on reset resets the form field
 4. Alt Flow 2: Clicking on cancel or outside the form saves the inputted value
-5. Error case 1: The player name is empty
+5. R1 - Error case 1: The player name is empty
 6. Error case 2: An error occured on the server side
+7. R2 - the player name cannot be a duplicate of an existing player name
 
 # Code Design
 
