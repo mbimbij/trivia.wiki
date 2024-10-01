@@ -11,7 +11,8 @@ Refactor how a user joins a game, using a visually appealing form. The user can 
 2. R2 - the player name cannot be a duplicate of an existing player name
 
 # Scenarios & Examples
-1. Happy case 1: The user joins a game successfully without changing its name
+1. Precondition: The default player name input is the user name
+2. Happy case 1: The user joins a game successfully without changing its name
 2. Happy case 2: The user joins a game successfully with a different name
 3. Alt Flow 1: Clicking on reset resets the form field
 4. Alt Flow 2: Clicking on cancel or outside the form saves the inputted value
@@ -19,19 +20,15 @@ Refactor how a user joins a game, using a visually appealing form. The user can 
 6. Error case 2: An error occured on the server side
 7. R2 - the player name cannot be a duplicate of an existing player name
 
+
+
 # Code Design
 
 [high-level](https://miro.com/app/board/uXjVMplWo4k=/)
 
 # Tests
-* Precondition: The default player name input is the user name
-* Happy case 1: The user joins a game successfully without changing its name
-* Happy case 2: The user joins a game successfully with a different name
-* Alt Flow 1 - reset form input - TBD
-* Alt Flow 2 - save form input - TBD
-* Error case 1: The player name is empty
-* Error case 2: An error occured on the server side
-* R2: Duplicate Player Name
+1. e2e tests
+2. frontend unit tests (to be defined)
 
 # Questions
 * In what cases exactly do we want to save or reset the input value, if at all ? 
