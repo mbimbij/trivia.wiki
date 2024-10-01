@@ -30,6 +30,7 @@ Refactor how a user joins a game, using a visually appealing form. The user can 
 * Alt Flow 2 - save form input - TBD
 * Error case 1: The player name is empty
 * Error case 2: An error occured on the server side
+* Precondition 1: The default player name input is the user name
 
 # Questions
 * In what cases exactly do we want to save or reset the input value, if at all ? 
