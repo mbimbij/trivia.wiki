@@ -4,7 +4,7 @@ Refactor the creation of a new game, using a visually appealing form. The user c
 # Visual Design
 * [High-Level Design Impacts - Miro](https://miro.com/app/board/uXjVLT_JmbQ=/)
 * [Low-Level Design & Collaborations - Miro](https://miro.com/app/board/uXjVLWl16cw=/)
-* [Low-Level Design - open dialog - PlantUml](https://miro.com/app/board/uXjVLWl16cw=/)
+* [Low-Level Design - open dialog - PlantUml](https://github.com/mbimbij/trivia/blob/main-web-version/java/docs/docs/dialog/create-game/open-dialog.puml)
 
 # Rules
 1. R1 - the name of the game cannot be blank (empty or whitespaces)
