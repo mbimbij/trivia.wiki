@@ -2,9 +2,9 @@
 Refactor how a user joins a game, using a visually appealing form. The user can join the game with a name different than its user name.
 
 # Visual Design
-* [High-Level Design Impacts - Miro Link](https://www.figma.com/design/RSUJ5xslufP2NuONRVkUCB/Trivia?node-id=2-22&t=URijzLA5Wq3y8quW-1)
-* (coming soon) Code Impacts
-* (coming soon) Use Cases & Interactions Impacts
+* [High-Level Design Impacts - Miro](https://miro.com/app/board/uXjVLT_VD1c=/)
+* [Low-Level Design & Collaborations - Miro - Same as Create Game](https://miro.com/app/board/uXjVLWl16cw=/)
+  * (follow-up) Make it its own dedicated page
 
 # Rules
 1. R1 - the player name cannot be blank
