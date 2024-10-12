@@ -2,9 +2,9 @@
 Refactor the creation of a new game, using a visually appealing form. The user can create a game with a player name that is different from his or her user name.
 
 # Visual Design
-* [High-Level Design Impacts - Miro Link](https://www.figma.com/design/RSUJ5xslufP2NuONRVkUCB/Trivia?node-id=2-22&t=URijzLA5Wq3y8quW-1)
-* (coming soon) Code Impacts
-* (coming soon) Use Cases & Interactions Impacts
+* [High-Level Design Impacts - Miro](https://miro.com/app/board/uXjVLT_JmbQ=/)
+* [Low-Level Design & Collaborations - Miro](https://miro.com/app/board/uXjVLWl16cw=/)
+* [Low-Level Design - open dialog - PlantUml](https://miro.com/app/board/uXjVLWl16cw=/)
 
 # Rules
 1. R1 - the name of the game cannot be blank (empty or whitespaces)
